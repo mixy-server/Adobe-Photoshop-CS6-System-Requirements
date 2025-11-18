@@ -1,1 +1,1 @@
-# Adobe-Photoshop-CS6-System-Requirements
+
